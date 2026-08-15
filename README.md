@@ -3,13 +3,13 @@
 An ESP32-based low-power temperature monitor. 
 
 ---
-* **[Project Overview / Report](OVERVIEW.md)** — Project overview and methodology. *(Update filename if different)*
+* **[Project Overview / Report](OVERVIEW.md)** — Project overview and methodology. 
 
- ###  Code & Documentation
+ ###  Code:
 * **[smart_temp.ino](smart_temp.ino)** — Final code for physical hardware.
 * **[main.cpp](main.cpp)** — Prototype code used in Wokwi virtual simulation.
 
-###  Project Visuals & Proofs
+###  Project Visuals
 All images are located in the **[`Smart_temp_monitoring_system/`](Smart_temp_monitoring_system/)** folder
 
 ---
