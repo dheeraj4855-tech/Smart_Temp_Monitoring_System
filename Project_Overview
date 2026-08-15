@@ -1,0 +1,12 @@
+This project implements a low-power temperature monitoring system utilizing an ESP32 microcontroller, a DHT22 sensor, a buzzer, and an OLED screen.
+
+Instead of streaming data continuously, the system executes local decision logic:
+
+•	Temp Difference Evaluation: The microcontroller compares live temperature readings against the previous stored temperature in non-volatile EEPROM (Flash memory).
+
+•	Condition: The Wi-Fi connection is initialized only when a significant temperature change (ΔT ≥ 1.0°C) is detected.
+
+•	Deep Sleep State: If the temperature remains stable, the device skips network transmission entirely and returns immediately to a low-power deep sleep state, waking every 10 minutes via RTC timer.
+
+Engineering Fix — Why This Saves Power:
+Waking the radio is the single most power-hungry operation on an ESP32. By gating Wi-Fi/Blynk transmission behind a ΔT ≥ 1.0°C threshold, the device avoids needless network activity during stable conditions, extending battery life considerably versus continuous streaming.
